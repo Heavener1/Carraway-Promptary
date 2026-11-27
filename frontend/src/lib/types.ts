@@ -2,7 +2,8 @@ export type PromptType =
   | "text_to_image"
   | "image_to_image"
   | "text_to_video"
-  | "image_to_video";
+  | "image_to_video"
+  | "image_edit";
 
 export type PromptStatus = "draft" | "pending" | "published" | "rejected";
 
@@ -237,4 +238,83 @@ export interface AssistantSettingsInput {
   system_prompt: string | null;
   api_key?: string;
   clear_api_key?: boolean;
+}
+
+export interface DanceTimelineEntry {
+  t: string;
+  a: string;
+}
+
+export interface DanceItem {
+  id: string;
+  slug: string;
+  title: string;
+  description: string | null;
+  model: string | null;
+  category: string | null;
+  tags: { id: string; name: string; slug: string }[];
+  video_url: string | null;
+  poster_url: string | null;
+  duration: number | null;
+  width: number | null;
+  height: number | null;
+  i2va_prompt: string;
+  t2va_prompt: string;
+  params: Record<string, unknown>;
+  subtitle: string;
+  notes: string;
+  structure: string;
+  posture: string;
+  source_duration: number | null;
+  h3_duration: number | null;
+  shot_count: number;
+  action_units: number;
+  has_vocal: boolean;
+  timeline: DanceTimelineEntry[];
+  view_count: number;
+  like_count: number;
+}
+
+export interface DanceListResponse {
+  items: DanceItem[];
+  total: number;
+}
+
+export interface ImageEditAsset {
+  url: string;
+  width: number | null;
+  height: number | null;
+}
+
+export interface ImageEditStyle {
+  value: string;
+  label: string;
+  label_en: string;
+  count: number;
+}
+
+export interface ImageEditItem {
+  id: string;
+  slug: string;
+  title: string;
+  description: string | null;
+  model: string | null;
+  category: string | null;
+  tags: { id: string; name: string; slug: string }[];
+  positive_prompt: string;
+  negative_prompt: string | null;
+  params: Record<string, unknown>;
+  images: ImageEditAsset[];
+  section: string;
+  style_family: string;
+  style_family_en: string;
+  prompt_length: number;
+  view_count: number;
+  like_count: number;
+}
+
+export interface ImageEditListResponse {
+  items: ImageEditItem[];
+  total: number;
+  styles: ImageEditStyle[];
 }

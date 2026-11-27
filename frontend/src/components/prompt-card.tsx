@@ -2,6 +2,7 @@
 
 import { Eye, Heart, MessageCircle, Play, Sparkles } from "lucide-react";
 import Image from "next/image";
+import { useRef } from "react";
 
 import { useI18n } from "@/components/i18n-provider";
 import { LocalizedLink } from "@/components/locale-link";
@@ -17,14 +18,34 @@ export function PromptCard({ prompt }: { prompt: PromptSummary }) {
     ? ((dict.categories as Record<string, string>)[prompt.category] ??
       prompt.category)
     : null;
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  function startPreview() {
+    const element = videoRef.current;
+    if (!isVideo || !element) return;
+    element.currentTime = 0;
+    void element.play().catch(() => undefined);
+  }
+
+  function stopPreview() {
+    const element = videoRef.current;
+    if (!isVideo || !element) return;
+    element.pause();
+    element.currentTime = 0;
+  }
 
   return (
-    <article className="group overflow-hidden rounded-2xl border border-border/80 bg-surface/70 transition duration-300 hover:-translate-y-0.5 hover:border-accent/40 hover:shadow-2xl hover:shadow-accent/5">
+    <article
+      onMouseEnter={startPreview}
+      onMouseLeave={stopPreview}
+      className="group overflow-hidden rounded-2xl border border-border/80 bg-surface/70 transition duration-300 hover:-translate-y-0.5 hover:border-accent/40 hover:shadow-2xl hover:shadow-accent/5"
+    >
       <LocalizedLink href={`/prompts/${prompt.slug}`} className="block">
         <div className="relative aspect-[4/5] overflow-hidden bg-surface-2">
           {cover ? (
             isVideo ? (
               <video
+                ref={videoRef}
                 src={cover}
                 muted
                 loop

@@ -22,9 +22,13 @@ export function SiteHeader() {
   const currentPath = stripLocaleFromPath(pathname);
   const links = [
     { href: "/", label: dict.nav.discover },
+    { href: "/dance", label: dict.nav.dance },
+    { href: "/gallery", label: dict.nav.gallery },
     { href: "/news", label: dict.nav.news },
     { href: "/forum", label: dict.nav.forum },
   ];
+  const isActive = (href: string) =>
+    href === "/" ? currentPath === "/" : currentPath.startsWith(href);
 
   async function logout() {
     try {
@@ -49,10 +53,7 @@ export function SiteHeader() {
 
         <nav className="hidden items-center gap-1 md:flex">
           {links.map((link) => {
-            const active =
-              link.href === "/"
-                ? currentPath === "/"
-                : currentPath.startsWith(link.href);
+            const active = isActive(link.href);
             return (
               <LocalizedLink
                 key={link.href}
@@ -129,6 +130,24 @@ export function SiteHeader() {
           )}
         </div>
       </div>
+
+      <nav className="border-t border-border/60 md:hidden">
+        <div className="scrollbar-thin mx-auto flex w-full max-w-[1400px] items-center gap-1 overflow-x-auto px-4 py-2">
+          {links.map((link) => (
+            <LocalizedLink
+              key={link.href}
+              href={link.href}
+              className={`shrink-0 whitespace-nowrap rounded-lg px-3 py-1.5 text-xs transition ${
+                isActive(link.href)
+                  ? "bg-surface-2 text-foreground"
+                  : "text-muted hover:bg-surface-2/60 hover:text-foreground"
+              }`}
+            >
+              {link.label}
+            </LocalizedLink>
+          ))}
+        </div>
+      </nav>
     </header>
   );
 }

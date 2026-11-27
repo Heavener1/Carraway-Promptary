@@ -14,6 +14,7 @@ class PromptType(StrEnum):
     image_to_image = "image_to_image"
     text_to_video = "text_to_video"
     image_to_video = "image_to_video"
+    image_edit = "image_edit"
 
 
 class PromptStatus(StrEnum):

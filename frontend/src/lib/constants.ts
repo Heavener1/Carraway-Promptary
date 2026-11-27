@@ -5,6 +5,7 @@ export const PROMPT_TYPE_VALUES: PromptType[] = [
   "image_to_image",
   "text_to_video",
   "image_to_video",
+  "image_edit",
 ];
 
 export const SORT_VALUES = ["latest", "popular", "views"] as const;
@@ -19,6 +20,8 @@ export const CATEGORIES = [
   "电影",
   "动漫",
   "建筑",
+  "动作复刻",
+  "图片编辑",
   "其他",
 ];
 
@@ -32,6 +35,7 @@ export const MODEL_SUGGESTIONS = [
   "可灵",
   "即梦",
   "海螺",
+  "MiniMax H3",
 ];
 
 export const NEWS_CATEGORIES = [

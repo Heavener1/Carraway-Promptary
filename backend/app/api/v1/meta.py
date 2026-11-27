@@ -9,9 +9,21 @@ PROMPT_TYPES = [
     {"value": "image_to_image", "label": "图生图", "short": "I2I"},
     {"value": "text_to_video", "label": "文生视频", "short": "T2V"},
     {"value": "image_to_video", "label": "图生视频", "short": "I2V"},
+    {"value": "image_edit", "label": "图片编辑", "short": "I2E"},
 ]
 
-CATEGORIES = ["摄影", "插画", "3D", "设计", "电影", "动漫", "建筑", "其他"]
+CATEGORIES = [
+    "摄影",
+    "插画",
+    "3D",
+    "设计",
+    "电影",
+    "动漫",
+    "建筑",
+    "动作复刻",
+    "图片编辑",
+    "其他",
+]
 
 MODELS = [
     "Midjourney",
@@ -23,6 +35,7 @@ MODELS = [
     "可灵",
     "即梦",
     "海螺",
+    "MiniMax H3",
 ]
 
 

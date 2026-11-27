@@ -1,0 +1,234 @@
+{
+  "source": "D:/code/prompts/图片编辑提示词.md",
+  "category": "图片编辑",
+  "type": "image_edit",
+  "items": [
+    {
+      "id": "edit_01",
+      "section": "1",
+      "title": "3D 破框编辑摄影：主体跃出相框",
+      "description": "把参考照片装进极简相框，主体与前景元素自然破框而出，营造物理可信的高级 3D 立体错觉。",
+      "prompt": "Transform the reference photo into a premium 3D pop-out editorial photograph with a sophisticated, minimalist art direction.\n\nCOMPOSITION & BACKGROUND\nPlace the original photograph within a vertical rectangular photo frame on a warm, off-white, subtly textured paper background. Maintain a clean, elegant composition with balanced spacing and refined editorial aesthetics.\n\n3D POP-OUT EFFECT\nCreate a convincing three-dimensional illusion in which the main subject and selected foreground elements naturally extend beyond the frame's borders, as if emerging from the photograph into the viewer's space. Preserve realistic proportions, natural contours, and seamless transitions between the framed image and the protruding elements. Ensure the depth effect feels physically believable rather than artificial or exaggerated.\n\nPRESERVE THE ORIGINAL\nMaintain the subject's exact identity, facial features, expression, pose, clothing, original environment, colors, lighting characteristics, and all defining details. Do not alter, reinterpret, or replace any essential elements of the reference photo.\n\nLIGHTING & REALISM\nUse soft, natural lighting with realistic directional shadows cast by the frame and protruding elements onto the paper surface. Incorporate subtle contact shadows, authentic depth cues, delicate film grain, and highly detailed, photorealistic textures. Ensure the entire composition feels like a professionally photographed physical artwork.\n\nFINAL STYLE & FORMAT\nPremium editorial photography, minimalist luxury art direction, warm neutral tones, refined composition, seamless 3D depth illusion, photorealistic rendering, and exceptional detail. Vertical 3:4 aspect ratio.\n\nSTRICT RESTRICTIONS: No text, typography, logos, watermarks, decorative graphics, additional objects, or unnecessary embellishments. Keep the focus entirely on the original photograph and its realistic 3D pop-out effect.",
+      "negative_prompt": "text, typography, logos, watermarks, decorative graphics, additional objects, unnecessary embellishments",
+      "model": null,
+      "params": {
+        "aspect_ratio": "3:4"
+      },
+      "tags": [
+        "3D破框",
+        "编辑摄影",
+        "相框错觉"
+      ],
+      "images": [
+        {
+          "file": "image-3.png",
+          "width": 832,
+          "height": 1248
+        }
+      ],
+      "style_family": "立体错觉",
+      "style_family_en": "Spatial illusion"
+    },
+    {
+      "id": "edit_02",
+      "section": "2",
+      "title": "上下分屏：原片 × 印象派厚涂油画小卡",
+      "description": "上半保留原片实景，下半同一场景重绘为印象派厚涂油画，配轻盈手写书法感文字，像一幅装裱起来的艺术小卡。",
+      "prompt": "【使用前确认】请先读取我上传图片；若未收到原图，先要求上传。若不具备图像编辑能力，请明确说明，不要用文字冒充图片。\n【作者原始提示词】\n3:4 竖向构图，画布垂直对半，上下各占 50%。\n【上半·原片】载入上传照片实景原画面，保持真实拍摄、原生质感、光影与色彩。不改写、不裁切、不重绘。上半 100% 无文字。\n【下半·印象派厚涂油画】底为干净的米白/奶油纸面，带轻微纸纤维与颗粒肌理，适量留白。 把上半部分同一场景（人物、动物、环境）用印象派厚涂油画/厚重水彩重绘：笔触清晰、颜料堆叠、带明显厚度与质感，像用小刮刀和画笔一层层抹出肌理。 保留人物最核心、最打动人的特征与情绪能量——发型、眼神、神态、标志性衣着；弱化或留白杂碎细节，让画面的情绪张力胜过写实精度。 这不是写真翻版，而是带情绪的再创作，拙朴、诚实、有温度。 场景铺满整个下半幅，是一幅连续、完整的油画：上为天空与云，中为草地、人物与动物，下为水面与倒影，按真实透视自然铺开，稳稳落地不悬空。\n【文字·手写书法感】文字仅出现在下半油画纸面区域，上半照片区一律无字。 手写/书法/手绘感，字迹轻盈有呼吸，绝不用电脑打印体。\n左上：英文主题标题（如「Little Daydream」「Run to The Wind」）\n其下：小号副标题（如「Let the heart follow the light.」）\n左下：编号（如「No.2025-0601」）\n右下：更小英文注释，贴底部纸边（如「Spring is what happens while you're busy making other plans.」）\n【氛围】安静、治愈、明亮、梦幻，像一幅被装裱起来的印象派艺术小卡。摒弃厚重阴影与写实渲染，简洁克制、留白通透，只留原片、厚涂重绘与几句轻盈手写字。画面边缘如水彩自然晕开、融进米白纸面，无硬边框，但主体完整落地、前后层次清晰。只再现现有主体，绝不凭空加无关人物或人脸。\n\n【保持不变】按上方作者要求保留原照片主体的身份、主要轮廓、姿态与关键配色。\n【我的补充要求】{补充要求，可留空}。未填写时完整沿用作者原始要求。",
+      "negative_prompt": null,
+      "model": null,
+      "params": {
+        "aspect_ratio": "3:4"
+      },
+      "tags": [
+        "印象派",
+        "厚涂油画",
+        "手写字",
+        "上下分屏"
+      ],
+      "images": [
+        {
+          "file": "image-2b.png",
+          "width": 1248,
+          "height": 832
+        },
+        {
+          "file": "image-2.png",
+          "width": 768,
+          "height": 1376
+        }
+      ],
+      "style_family": "绘画转绘",
+      "style_family_en": "Painterly redraw"
+    },
+    {
+      "id": "edit_03",
+      "section": "3",
+      "title": "复古邮票微缩景观",
+      "description": "照片转 3:4 竖版复古邮票微缩世界：地标从邮票内自然延伸到前景，左上角保留原片小图，自动匹配城市名与邮戳。",
+      "prompt": "【使用前确认】请先读取我上传图片；若未收到原图，先要求上传。若不具备图像编辑能力，请明确说明，不要用文字冒充图片。\n【作者原始提示词】\n请把我上传的照片转化成一张3:4竖版复古邮票微缩景观。\n画面中央是一张巨型旧邮票，带有齿孔、泛黄纸张、褪色油墨和复古邮戳。保留照片中最有辨识度的地标、建筑、山峰、桥梁、车辆或街道，将道路、水面、建筑底部、车辆或植物从邮票内部自然延伸到前景，形成平面邮票变成立体微缩世界的效果。\n邮票内外必须是同一个连续场景，保持正确的透视、接触、遮挡和光影。同一个地标或车辆只出现一次，让它直接跨越邮票边缘，避免内外重复生成。\n把未经处理的原照片缩小放在左上角，约占画面宽度的20%，加细窄米白边框和轻微投影。根据照片地点自动匹配城市名称、邮戳、配色和一位微型旅行者。\n整体采用温柔电影光、浅景深和高质量微缩模型摄影质感。不要画面外标题、无意义文字、Logo、水印和黑色说明栏。\n\n【保持不变】保持地标结构及邮票内外的连续透视；同一地标或车辆只出现一次。若无法确定真实地点，先询问我，不虚构城市或地标名称。\n【我的补充要求】{补充要求，可留空}。未填写时完整沿用作者原始要求。",
+      "negative_prompt": "画面外标题、无意义文字、Logo、水印、黑色说明栏",
+      "model": null,
+      "params": {
+        "aspect_ratio": "3:4"
+      },
+      "tags": [
+        "复古邮票",
+        "微缩景观",
+        "旅行"
+      ],
+      "images": [
+        {
+          "file": "image-1.png",
+          "width": 832,
+          "height": 1248
+        }
+      ],
+      "style_family": "立体错觉",
+      "style_family_en": "Spatial illusion"
+    },
+    {
+      "id": "edit_04",
+      "section": "4",
+      "title": "2D 角色转收藏级 3D 手办场景",
+      "description": "将 2D 角色插画制成照片级收藏手办，置于工作室桌面，背景屏幕显示 Blender 建模过程，附包装盒与模型工具。",
+      "prompt": "将用户提供的2D图片生成一张高品质、照片级的3D模型手办图片。手办应制作精良，细致入微地捕捉2D角色插画中的精髓和设计。\n\n**手办细节：**\n\n- **姿势：** 手办的姿势应动态化，反映2D图片中原始角色的动作或标志性姿态。\n- **服饰与配件：** 忠实地以三维形式再现2D角色的所有服饰、盔甲、配饰（如武器、首饰、头饰）以及复杂的图案，并赋予其逼真的纹理（如布料的褶皱、金属的光泽、皮革的纹理）。\n- **头发：** 头发应塑造成具有流动感和真实感的造型，与角色的发型和长度相匹配。\n- **面部特征：** 手办的面部应准确呈现角色的表情和五官。\n- **材质外观：** 手办应呈现出制作精良的塑料或树脂模型的质感，带有微妙的反光和适当的材质光泽。\n\n**场景与展示：**\n\n- **环境：** 手办摆放在一个整洁有序的桌面上，使用圆形透明丙烯酸基座，类似一个模型爱好者的工作室。\n- **背景屏幕：** 在手办后方的背景中，有一个电脑显示器，上面显示着该角色的3D模型Blender建模过程，展示其数字模型。屏幕应散发出柔和的光芒，照亮桌面的一部分。\n- **包装盒：** 在手办旁边，稍微面向观察者倾斜放置着手办的零售包装盒。包装盒的艺术设计应以与手办姿态相似的同一角色为特色，并带有风格化的品牌名称（例如：\"Good Smile Company\"或类似的虚构品牌），可能还有角色名称。包装盒应看起来专业设计。\n- **桌面物品：** 桌面上手办和包装盒周围，散落着各种模型工具和用品，可以包括：\n - 小罐颜料或油漆瓶\n - 精细的画笔\n - 模型工具（如镊子、小型切割刀、雕刻工具）\n - 带有网格线的切割垫\n - 参考书或画册\n - 其他一些暗示创意工作区的小型艺术相关杂物。\n- **灯光：** 场景应采用柔和的自然光或类似工作室的灯光照明，突出手办的细节，并产生柔和的阴影，营造出深度和真实感。\n\n**整体美感：** 图像应传达出一种已完成的、专业制作的收藏级手办的感觉，并将其置于其创作和开发背景中进行展示。焦点是手办本身，但周围的元素增强了其创作和展示的故事性。",
+      "negative_prompt": null,
+      "model": null,
+      "params": {},
+      "tags": [
+        "手办",
+        "3D",
+        "模型摄影"
+      ],
+      "images": [],
+      "style_family": "立体错觉",
+      "style_family_en": "Spatial illusion"
+    },
+    {
+      "id": "edit_05",
+      "section": "5",
+      "title": "日本旅行手账水彩插画",
+      "description": "照片转细腻水彩 + 手绘墨水插画，融合传统日本水彩与现代动漫风，保留人物可辨识特征与地标，复古旅行海报质感。",
+      "prompt": "将上传的照片转化为一幅精美的日本旅行手账风格插画，采用细腻水彩与手绘墨水美学。\n\n风格：传统日本水彩画与现代动漫风格插画融合，含蓄的墨水轮廓线，可见纸张纹理，干笔触技法，柔和的水彩晕染，自然的色彩渗透，呈现优雅复古旅行海报质感。\n\n主体：保留原始人物的可辨识特征，包括面部轮廓、发型、姿态、服饰和比例。用精致线条描绘人物，保持自然表情、柔和阴影与发丝细节。确保人物始终作为视觉焦点。\n\n背景：将原始环境重构为如画的日本旅行场景。保留可识别的地标、山脉、湖泊、建筑、树木等环境细节。远景元素简化为富有表现力的水彩笔触，同时保持景深与透视。\n\n构图：竖版3:4海报比例，主体置于下半部，风景背景向后延伸，上半部留白充足，边缘采用自然晕染过渡至纸张。\n\n色彩与纹理：暖调象牙手工纸质感，柔和的天空蓝、灰调海军蓝、浅米色、炭灰色与淡雅粉彩色。呈现可见纸纤维、轻微颜料剥落感、不完美笔触边缘与复古印刷纹理。\n\n光线：自然日光效果，柔和阴影与高光，宁静氛围，均衡对比度。\n\n最终效果：一幅精致简约的日本水彩旅行插画，呈现纹理纸上手绘质感，结合写实风景与动漫风格人物艺术。\n\n禁止文字、排版、边框、画框、照片写实、3D渲染、过度饱和色彩、光泽数字质感及多余装饰元素。保持干净通透的艺术构图。",
+      "negative_prompt": "文字、排版、边框、画框、照片写实、3D渲染、过度饱和色彩、光泽数字质感、多余装饰元素",
+      "model": null,
+      "params": {
+        "aspect_ratio": "3:4"
+      },
+      "tags": [
+        "水彩",
+        "旅行手账",
+        "日系"
+      ],
+      "images": [
+        {
+          "file": "image-4.png",
+          "width": 640,
+          "height": 832
+        }
+      ],
+      "style_family": "绘画转绘",
+      "style_family_en": "Painterly redraw"
+    },
+    {
+      "id": "edit_06",
+      "section": "6",
+      "title": "涂鸦破墙电影海报（Graffiti Come to Life）",
+      "description": "卡通角色以精细涂鸦壁画形式画在砖墙上，手部破墙而出与真实人物互动，街头艺术与时尚大片结合的电影海报。",
+      "prompt": "A portrait-oriented cinematic poster in the Graffiti Come to Life (Optical Illusion) style, where the cartoon character is not portrayed as a separate 3D figure standing beside the real person. Instead, the character exists as a highly detailed graffiti mural painted on a textured brick wall, while one or both of its hands appear to break through the wall as if coming to life, naturally wrapping around or interacting with the real subject standing in front of it. The illusion should feel seamless, convincing, and visually striking, blending realistic perspective, shadows, lighting, and depth to create the impression that the graffiti has become partially alive.\n\nThe overall composition should feature a modern cinematic atmosphere with dynamic lighting, rich color contrast, and carefully balanced depth. Enhance the poster with stylish graffiti-inspired decorative elements such as spray paint splashes, urban textures, paint drips, stencil patterns, geometric accents, subtle wall cracks, layered graphic shapes, and contemporary street-art details that strengthen the visual identity without making the design feel overcrowded.\n\nThe subject's pose must be completely different from the reference photo, appearing expressive, confident, and naturally dynamic rather than stiff or flat. The body language should resemble that of an international fashion model, conveying elegance, confidence, and effortless movement with a refined editorial aesthetic. The facial expression should feel lively, engaging, and full of personality, creating a stronger emotional connection with the viewer.\n\nThe outfit should reflect modern casual fashion with a stylish, contemporary look. Combine clothing pieces with varied colors, textures, materials, and subtle patterns to avoid a repetitive or monotonous appearance. The styling should feel fashionable, youthful, and visually balanced while remaining realistic and naturally wearable.\n\nEvery typography element within the poster should feature bold, premium, and eye-catching font styles that complement the graffiti concept. Use creative font treatments, layered text compositions, dynamic sizing, and modern graphic placement to ensure the typography becomes an integral part of the artwork rather than looking plain or generic.\n\nThe overall poster should deliver a premium, high-end visual experience with a fresh contemporary aesthetic. Avoid ordinary layouts, repetitive compositions, mediocre design choices, or generic visual treatments. Every element should contribute to a vibrant, visually rich, and modern street-art inspired masterpiece rendered in ultra-high-definition 8K quality with exceptional sharpness, realistic textures, and professional cinematic finishing.",
+      "negative_prompt": "ordinary layouts, repetitive compositions, mediocre design choices, generic visual treatments",
+      "model": null,
+      "params": {},
+      "tags": [
+        "涂鸦海报",
+        "街头艺术",
+        "破墙错觉"
+      ],
+      "images": [
+        {
+          "file": "image-5.png",
+          "width": 896,
+          "height": 1184
+        }
+      ],
+      "style_family": "海报设计",
+      "style_family_en": "Poster design"
+    },
+    {
+      "id": "edit_07",
+      "section": "7",
+      "title": "油画框守护者：宠物破画而出",
+      "description": "宠物从古典油画框中破画而出成为半实体守护者，与人物自然互动，超现实美术馆场景，人物与宠物双参考图。",
+      "prompt": "A portrait-oriented cinematic poster in the \"Living Oil Painting / Framed Guardian\" surreal art-fantasy style. Use the uploaded person photo as the identity reference for the human subject, and use the uploaded pet photo as the identity reference for the pet. Preserve the person's facial features, hairstyle, and recognizable appearance; preserve the pet's breed, fur color, markings, face shape, and unique features. Do not copy the original pose, clothing, or background from either reference photo.\n\nThe composition must not look like a simple photo collage or the pet standing stiffly beside the person. Instead, the pet emerges from a large classical oil painting inside an ornate golden frame, breaking out of the canvas as a semi-physical guardian. Its front paws, head, and part of its body push through the painted surface, while oil paint strokes, canvas fibers, pigment dust, and glowing cracks transform into realistic fur and living form. The pet interacts naturally with the human subject — for example, the person reaches up to touch the pet's paw, or the pet's painted paw gently rests on the person's shoulder. The illusion must feel seamless, cinematic, and emotionally connected, with realistic perspective, shadows, lighting, depth, and material transitions.\n\nThe human subject should have a completely different pose from the reference photo, appearing expressive, confident, and naturally dynamic like an international fashion model. Body language should feel elegant, effortless, and editorial, with a lively facial expression full of personality. The outfit should be modern casual fashion with varied colors, textures, materials, and subtle patterns, stylish and youthful but naturally wearable.\n\nThe background should be a moody contemporary art gallery with dramatic spotlights, polished floors, subtle reflections, floating pigment particles, and rich warm-and-cool color contrast. Add tasteful decorative elements such as ornate frame details, paint splashes, canvas texture, golden light accents, geometric gallery shadows, and layered atmospheric depth without overcrowding the poster.\n\nEvery typography element should use bold, premium, cinematic fonts with creative layered composition, dynamic sizing, and modern editorial placement. The title and text should feel integrated into the poster like a high-end movie poster, not plain or generic.\n\nThe final image should deliver a premium, high-end visual experience with a fresh surreal cinematic aesthetic. Avoid ordinary layouts, simple cut-and-paste collage, stiff poses, generic design, duplicated limbs, distorted faces, changed pet breed, messy text, or watermark. Render in ultra-high-definition 8K quality with exceptional sharpness, realistic textures, cinematic lighting, and professional poster finishing.",
+      "negative_prompt": "ordinary layouts, simple cut-and-paste collage, stiff poses, generic design, duplicated limbs, distorted faces, changed pet breed, messy text, watermark",
+      "model": null,
+      "params": {},
+      "tags": [
+        "油画框",
+        "宠物",
+        "超现实",
+        "电影海报"
+      ],
+      "images": [
+        {
+          "file": "image-6.png",
+          "width": 896,
+          "height": 1184
+        }
+      ],
+      "style_family": "海报设计",
+      "style_family_en": "Poster design"
+    },
+    {
+      "id": "edit_08",
+      "section": "8",
+      "title": "儿童绘本手绘风照片转绘",
+      "description": "照片转传统手绘绘本插画（水粉 + 彩铅），保留人数、姿态、构图与人物识别特征，温柔怀旧的绘本质感。",
+      "prompt": "{\n\"task\": \"Transform the uploaded original photograph into a charming, hand-painted children's storybook illustration.\",\n\n\"input\": {\n\"reference_image\": \"{{UPLOAD ORIGINAL PHOTO}}\"\n},\n\n\"style\": {\n\"art_style\": \"Traditional hand-painted picture book illustration\",\n\"medium\": \"Gouache and colored pencil on lightly textured paper\",\n\"visual_inspiration\": \"Warm, nostalgic Japanese and European children's book illustrations\",\n\"rendering\": \"Soft painterly brushwork, delicate pencil outlines, visible pigment texture, subtle dry-brush marks, imperfect hand-drawn details\",\n\"texture\": \"Fine paper grain, gentle chalky pigment, subtle watercolor-like color variation\",\n\"finish\": \"Authentic traditional illustration, handmade and organic, never resembling a digital filter or 3D render\"\n},\n\n\"subject_preservation\": {\n\"identity\": \"Preserve the recognizable identity, facial structure, age, hairstyle, skin tone, and distinguishing features of every person in the original photograph.\",\n\"people_count\": \"Maintain the exact number of people in the source image.\",\n\"pose\": \"Preserve the original body positions, gestures, head angles, and interactions.\",\n\"composition\": \"Retain the original arrangement of subjects and the overall framing.\",\n\"clothing\": \"Preserve the original clothing designs, silhouettes, and recognizable accessories while translating their appearance into painted fabric textures.\",\n\"objects\": \"Retain the important objects, pets, flowers, food, furniture, and background elements present in the original.\",\n\"expression\": \"Preserve the original emotional expression and relationship between subjects.\",\n\"accuracy\": \"Do not invent additional people, remove important subjects, change relationships, or replace the original scene.\"\n},\n\n\"illustration_treatment\": {\n\"faces\": \"Simplify facial details into expressive picture-book features while retaining each person's recognizable likeness. Use gentle blush on cheeks, softly defined noses, simple expressive eyes, and natural smiles only when present in the source.\",\n\"skin\": \"Warm peach and natural skin tones with visible painterly texture and soft tonal transitions.\",\n\"hair\": \"Render hair in layered, flowing brushstrokes with fine hand-drawn strands and natural color variation.\",\n\"clothing\": \"Use softly painted folds, knitted textures, delicate seams, and subtle pencil detailing.\",\n\"edges\": \"Use organic, slightly irregular hand-painted edges instead of sharp photographic contours.\",\n\"details\": \"Preserve meaningful details but simplify tiny visual elements into elegant illustrated shapes.\",\n\"shading\": \"Gentle, diffuse shading with minimal harsh shadows and no dramatic photorealistic lighting.\"\n},\n\n\"color_palette\": {\n\"overall\": \"Muted pastel colors, warm cream, sage green, dusty blue, lavender, butter yellow, soft coral, muted rose, and warm earthy browns.\",\n\"saturation\": \"Soft and restrained, with occasional natural pops of color.\",\n\"contrast\": \"Low to medium contrast with clear subject separation.\",\n\"highlights\": \"Soft creamy highlights with a subtle chalky finish.\",\n\"shadows\": \"Warm, desaturated shadows without black digital gradients.\"\n},\n\n\"background\": {\n\"preservation\": \"Retain the original background and its essential objects.\",\n\"treatment\": \"Translate background elements into simplified, softly painted forms consistent with the storybook aesthetic.\",\n\"depth\": \"Use gentle atmospheric separation rather than photographic depth of field.\",\n\"simplification\": \"Reduce distracting details without changing the location or scene.\",\n\"background_color\": \"Preserve the original dominant colors, allowing subtle warm or pastel harmonization.\"\n},\n\n\"composition\": {\n\"framing\": \"Match the original photograph.\",\n\"perspective\": \"Maintain the original camera angle and spatial relationships.\",\n\"cropping\": \"Do not crop, zoom, extend, or reposition the original image unnecessarily.\",\n\"aspect_ratio\": \"Preserve the original image aspect ratio.\",\n\"visual_balance\": \"Maintain the original visual hierarchy while creating a cohesive illustrated composition.\"\n},\n\n\"lighting_and_mood\": {\n\"lighting\": \"Soft natural daylight with gentle, evenly distributed illumination.\",\n\"mood\": \"Tender, comforting, innocent, nostalgic, intimate, and quietly joyful.\",\n\"atmosphere\": \"The feeling of a cherished moment illustrated in a beautifully printed children's book.\",\n\"emotional_tone\": \"Sincere and understated, avoiding exaggerated cuteness or artificial sentimentality.\"\n},\n\n\"quality_control\": {\n\"photographic_appearance\": \"Remove the photographic rendering while preserving the source image's recognizable content.\",\n\"avoid\": [\n\"Photorealistic skin\",\n\"Plastic or airbrushed faces\",\n\"Glossy 3D rendering\",\n\"Anime or manga styling\",\n\"Exaggerated cartoon proportions\",\n\"Oversized eyes\",\n\"Unnatural facial changes\",\n\"Excessive outlines\",\n\"Neon colors\",\n\"Harsh black shadows\",\n\"Heavy blur\",\n\"Artificial bokeh\",\n\"Unnecessary decorative elements\",\n\"Unrequested text or lettering\",\n\"Watermarks and signatures\",\n\"Unintended changes to the original composition\"\n],\n\"final_result\": \"A cohesive, high-quality, hand-painted storybook illustration that immediately resembles the original photograph, as if a skilled children's book illustrator lovingly painted the moment by hand.\"\n}\n}",
+      "negative_prompt": "Photorealistic skin, plastic or airbrushed faces, glossy 3D rendering, anime or manga styling, exaggerated cartoon proportions, oversized eyes, unnatural facial changes, excessive outlines, neon colors, harsh black shadows, heavy blur, artificial bokeh, unnecessary decorative elements, unrequested text or lettering, watermarks and signatures, unintended changes to the original composition",
+      "model": "GPT Image 2.5",
+      "params": {},
+      "tags": [
+        "儿童绘本",
+        "水粉插画",
+        "照片转绘"
+      ],
+      "images": [
+        {
+          "file": "image-7.png",
+          "width": 800,
+          "height": 1200
+        }
+      ],
+      "style_family": "绘画转绘",
+      "style_family_en": "Painterly redraw"
+    },
+    {
+      "id": "edit_09",
+      "section": "9",
+      "title": "人像质感精修（自然美肤）",
+      "description": "保持身份与五官的前提下做自然美肤与质感修饰：真实肤质纹理、柔和光泽、克制的轮廓修饰，避免塑料感与过度磨皮。",
+      "prompt": "warm off-white subtly textured paper background, soft natural lighting, realistic directional shadows, subtle contact shadows, authentic depth cues, delicate film grain, highly detailed photorealistic textures, premium editorial photography, minimalist luxury art direction, warm neutral tones, refined composition, photorealistic rendering, exceptional detail, physically believable depth, seamless transitions, natural contours, natural beauty retouching, realistic skin texture, subtle skin smoothing, gentle blemish removal, soft healthy glow, refined natural makeup, flawless but natural complexion, preserve exact identity and facial features, avoid over-smoothing, no plastic skin, natural chest-area contour refinement, C-cup or larger breast volume with full rounded projection, defined upper pole curvature, soft under-bust shadowing, tasteful silhouette shaping, maintain original clothing coverage and pose, realistic proportions, no exaggeration, no sexualization",
+      "negative_prompt": "over-smoothing, plastic skin, exaggerated proportions, sexualization",
+      "model": null,
+      "params": {
+        "source_file": "Qwen_image_2.1_01381.png"
+      },
+      "tags": [
+        "人像精修",
+        "自然美肤",
+        "质感"
+      ],
+      "images": [
+        {
+          "file": "Qwen_image_2.1_01381.png",
+          "width": 896,
+          "height": 1184
+        }
+      ],
+      "style_family": "人像精修",
+      "style_family_en": "Portrait retouch"
+    }
+  ]
+}

@@ -5,6 +5,8 @@ from app.api.v1 import (
     admin_assistant,
     assistant,
     auth,
+    dance,
+    image_edit,
     interactions,
     media,
     meta,
@@ -16,6 +18,8 @@ from app.api.v1 import (
 
 api_router = APIRouter()
 api_router.include_router(auth.router)
+api_router.include_router(dance.router)
+api_router.include_router(image_edit.router)
 api_router.include_router(users.router)
 api_router.include_router(interactions.router)
 api_router.include_router(prompts.router)

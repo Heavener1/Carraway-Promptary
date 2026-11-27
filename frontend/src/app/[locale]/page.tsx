@@ -1,4 +1,4 @@
-import { ArrowRight, Layers, Sparkles, Wand2 } from "lucide-react";
+import { ArrowRight, ArrowUpRight, Film, Image as ImageIcon, Layers, Sparkles, Wand2 } from "lucide-react";
 import type { Metadata } from "next";
 
 import { LocalizedLink } from "@/components/locale-link";
@@ -92,10 +92,69 @@ export default async function HomePage({
         </div>
       </section>
 
+      <section className="space-y-3">
+        <p className="text-xs font-medium uppercase tracking-widest text-muted">
+          {dict.home.channels.eyebrow}
+        </p>
+        <div className="grid gap-4 sm:grid-cols-2">
+          <ChannelCard
+            href="/dance"
+            icon={<Film className="h-5 w-5" />}
+            title={dict.home.channels.danceTitle}
+            description={dict.home.channels.danceDesc}
+            cta={dict.home.channels.explore}
+          />
+          <ChannelCard
+            href="/gallery"
+            icon={<ImageIcon className="h-5 w-5" />}
+            title={dict.home.channels.galleryTitle}
+            description={dict.home.channels.galleryDesc}
+            cta={dict.home.channels.explore}
+          />
+        </div>
+      </section>
+
       <div id="feed" className="scroll-mt-24">
         <PromptFeed initialData={initialData} initialTags={initialTags.items} />
       </div>
     </div>
+  );
+}
+
+function ChannelCard({
+  href,
+  icon,
+  title,
+  description,
+  cta,
+}: {
+  href: string;
+  icon: React.ReactNode;
+  title: string;
+  description: string;
+  cta: string;
+}) {
+  return (
+    <LocalizedLink
+      href={href}
+      className="group flex items-start gap-4 rounded-2xl border border-border/70 bg-surface/40 p-5 transition duration-300 hover:-translate-y-0.5 hover:border-accent/40 hover:bg-surface/70"
+    >
+      <span className="grid h-11 w-11 shrink-0 place-items-center rounded-xl border border-accent/20 bg-accent/10 text-accent">
+        {icon}
+      </span>
+      <span className="min-w-0 flex-1">
+        <span className="flex items-center gap-1.5 text-sm font-semibold text-foreground">
+          {title}
+          <ArrowUpRight className="h-3.5 w-3.5 text-muted transition group-hover:text-accent" />
+        </span>
+        <span className="mt-1 block text-xs leading-6 text-muted">
+          {description}
+        </span>
+      </span>
+      <span className="hidden shrink-0 self-center text-xs text-muted transition group-hover:text-accent sm:block">
+        {cta} →
+      </span>
+    </LocalizedLink>
   );
 }
 

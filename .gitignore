@@ -48,3 +48,20 @@ logs/
 Thumbs.db
 .idea/
 .vscode/
+
+# ---------- Binary media: keep out of git, use object storage ----------
+# User uploads, generated images and videos must go to S3-compatible
+# storage and be tracked in the database, never committed to the repo.
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.webp
+*.heic
+*.mp4
+*.mov
+*.webm
+*.avi
+*.mkv
+*.m4v
