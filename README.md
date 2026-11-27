@@ -20,6 +20,8 @@
 
 尚未实现（已在数据模型和目录结构中预留）：评论回复与点赞、关注、通知、资讯 RSS 自动采集、论坛发帖、用户管理、邮件验证。
 
+媒体存储：二进制素材（用户上传、生成图与视频）不再提交进 Git，统一放 S3 兼容对象存储，由数据库记录 URL、尺寸、类型与归属；该方案为下一步工作，两个 seed 脚本的本地素材复制逻辑在此之前处于停用状态。
+
 ---
 
 ## 技术栈
@@ -273,17 +275,17 @@ published 被作者修改 ──> pending（重新审核），published_at 清�
   uv run python scripts/seed_dance_prompts.py --force   # 改过 manifest 或提示词后重建
   ```
 
-  脚本沿用 `seed_demo.py` 的 `create_prompt` + `review_prompt` 范式自动发布，并把 `scripts/data/dance/videos|posters` 里的素材同步到 `media/2026/11/`。
-- **新增样本**：往 `scripts/data/dance/` 放入 `dance_NN_i2va.txt`、`dance_NN_t2va.txt`、`videos/dance_NN.mp4`、`posters/dance_NN.jpg`，在 `manifest.json` 的 `items` 追加同 `id` 条目，再执行 `--force`。视频须为浏览器可播的 H.264 MP4（HEVC 源片先转码）。
+  脚本沿用 `seed_demo.py` 的 `create_prompt` + `review_prompt` 范式自动发布。原先从 `scripts/data/dance/videos|posters` 复制素材到 `media/2026/11/` 的逻辑已随二进制素材移出仓库而停用，等待 S3 兼容对象存储 + 数据库元数据方案接入后恢复。
+- **新增样本（待 S3 改造）**：文本侧继续维护 `scripts/data/dance/` 下的 `dance_NN_i2va.txt`、`dance_NN_t2va.txt` 与 `manifest.json`；视频与海报不再放进仓库，需上传对象存储并把 URL / 元数据写入数据库后再执行 `--force`。视频须为浏览器可播的 H.264 MP4（HEVC 源片先转码）。
 - 提示词均为**纯动作版**：只描述动作轨迹、节拍、镜头方法与音景，不含人物 / 服装 / 背景，并已追加 `Clothing lock` 禁止对衣服做任何修正；外观由首帧图或模型决定。
 
 ### 图片编辑提示词库
 
 来自外部收集（`D:/code/prompts/图片编辑提示词.md`）的 9 条图生图编辑提示词，走通用提示词流：分类「图片编辑」，类型为专用 `image_edit`（上传照片 + 编辑指令），每条附 1–2 张生成效果图（`edit_04` 手办条目无图）。
 
-- **数据自包含**在 `backend/scripts/data/image-edit/`：`manifest.json`（标题、描述、提示词全文、negative、tags、配图与实测尺寸）+ `images/`（9 张效果图）。
-- **导入 / 更新**：`cd backend && uv run python scripts/seed_image_edit_prompts.py [--force]`，幂等按标题跳过，`--force` 删除重建。图片复制进 `media/YYYY/MM/`。
-- **新增样本**：在 `manifest.json` 的 `items` 追加条目（配图放入 `images/`），执行 `--force`。
+- **文本数据**在 `backend/scripts/data/image-edit/manifest.json`（标题、描述、提示词全文、negative、tags、配图文件名与实测尺寸）；原先随仓库提供的 `images/` 效果图已移除，改由对象存储 + 数据库记录管理。
+- **导入 / 更新**：`cd backend && uv run python scripts/seed_image_edit_prompts.py [--force]`，幂等按标题跳过，`--force` 删除重建。原先复制图片到 `media/YYYY/MM/` 的逻辑待 S3 改造后启用。
+- **新增样本（待 S3 改造）**：在 `manifest.json` 的 `items` 追加条目；配图上传到对象存储并记录 URL，再执行 `--force`。
 - `image_edit` 类型已接入前后端：后端 `PromptType` 枚举 + `validate_assets`（效果图可选，不做强制）+ `/meta/options`；前端 `types.ts`、`PROMPT_TYPE_VALUES`、zh/en `promptTypes`（label「图片编辑」/ short「I2E」）。
 - **画廊频道**：入口 `/zh/gallery` 与 `/en/gallery`。只读聚合接口 `GET /api/v1/image-edit` 合并 `prompts` 表中 `category = 图片编辑` 的已发布记录与 `manifest.json` 的章节号、风格族（`style_family`）及效果图，返回 `items` / `total` / `styles`。页面为大图网格 + 风格族筛选 + 全文搜索，抽屉内支持多图切换、正向 / 负向提示词一键复制与跳转社区详情页。
 - **可发现性**：首页 hero 下新增动作库 / 图片编辑两个频道快捷入口；导航栏补了移动端横向导航（此前桌面导航 `md:hidden`，手机端完全没有频道入口）。
